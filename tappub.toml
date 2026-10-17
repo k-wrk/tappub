@@ -1,0 +1,17 @@
+[project]
+name = "tappub"
+version = "1.0.0"
+description = "Agnostic CLI to publish and update Homebrew Tap formulas automatically"
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/k-wrk/tappub"
+
+[tap]
+repo = "k-wrk/homebrew-tap"
+
+[build]
+type = "cargo"
+build_dependencies = ["rust"]
+dependencies = []
+
+[hooks]
+files = ["Cargo.toml"]
