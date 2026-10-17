@@ -7,11 +7,12 @@ homepage = "https://github.com/k-wrk/tappub"
 
 [tap]
 repo = "k-wrk/homebrew-tap"
+branch = "main"
 
 [build]
 type = "cargo"
-build_dependencies = ["rust"]
 dependencies = []
+build_dependencies = ["rust"]
 
 [hooks]
 files = ["Cargo.toml"]
