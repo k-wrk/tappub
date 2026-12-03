@@ -285,7 +285,17 @@
   margin-bottom: 1.1rem !important;
 }
 
-/* Editorial grid cards */
+/* Editorial grid cards — balanced 2x2 grid on landing page */
+.tappub-landing .grid.cards > ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+@media (max-width: 40rem) {
+  .tappub-landing .grid.cards > ul {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 [data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li {
   background-color: #182832;
   border: 1px solid #263d4a;
