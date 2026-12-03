@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="docs/assets/tappub-mascot.png" alt="tappub Mascot" width="140" />
+</p>
+
 # tappub
 
 A language-agnostic CLI tool written in Rust to automate releasing software and publishing formulas directly to a **Homebrew Tap**.
 
 Like `npm publish` or `cargo publish`, but for **Homebrew Taps**.
+
+- **Documentation:** [https://k-wrk.github.io/tappub/](https://k-wrk.github.io/tappub/)
 
 ---
 
